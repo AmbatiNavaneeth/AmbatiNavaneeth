@@ -100,111 +100,50 @@
 
 ## 🚀 Featured Projects
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=4C8DFF&height=3&width=100" width="100%"/>
-
 <table width="100%">
-<tr>
-<td width="100%">
+<tr><td width="100%">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=4C8DFF&height=65&section=header&text=Service%20Hub&fontSize=26&fontColor=ffffff&fontAlignY=65" width="100%"/>
+**🟦 Service Hub** — *service-booking platform with full browse-and-book workflow*
+<br>`Python` `Django` `MySQL` `JavaScript`
+<br>🔗 [Repo](https://github.com/AmbatiNavaneeth/servicehub) · 🚀 [Live Demo](https://servicehub-xi-two.vercel.app/)
 
-<i>Service-booking platform where users browse services and manage bookings end-to-end.</i>
+</td></tr>
+<tr><td width="100%">
 
-![Secure Auth](https://img.shields.io/badge/-Secure_Auth-4C8DFF?style=flat-square&logoColor=white)
-![Booking Workflow](https://img.shields.io/badge/-Booking_Workflow-4C8DFF?style=flat-square)
-![MySQL Backend](https://img.shields.io/badge/-MySQL_Backend-4C8DFF?style=flat-square)
-&nbsp;|&nbsp;
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+**🟧 TaskFlow** — *full-stack project management with JWT auth & role-based (PBAC) permissions*
+<br>`Python` `Django REST` `React` `MySQL` `Docker`
+<br>🔗 [Repo](https://github.com/AmbatiNavaneeth/TaskFlow) · 🚀 [Live Demo](https://taskflow-chi-navy.vercel.app/)
 
-[![GitHub](https://img.shields.io/badge/GitHub-View_Repo-181717?style=for-the-badge&logo=github)](https://github.com/AmbatiNavaneeth/servicehub)
-[![Live Demo](https://img.shields.io/badge/Live-Demo-2EA44F?style=for-the-badge&logo=vercel&logoColor=white)](https://servicehub-xi-two.vercel.app/)
+</td></tr>
+<tr><td width="100%">
 
-</td>
-</tr>
+**🟩 V9 Home Furniture** — *responsive business site with WhatsApp & Maps integration*
+<br>`React` `JavaScript` `CSS3`
+<br>🔗 [Repo](https://github.com/AmbatiNavaneeth/v9furniture) · 🚀 [Live Demo](https://v9homefurniture.netlify.app/)
+
+</td></tr>
+<tr><td width="100%">
+
+**🟪 AI FinOps & Guardrail Proxy** — *OpenAI-compatible proxy with semantic caching & model routing to cut LLM spend*
+<br>`Python` `FastAPI` `Groq API` `Qdrant` `SQLAlchemy`
+<br>🔗 [Repo](https://github.com/AmbatiNavaneeth/ai-finops-guardrail)
+
+</td></tr>
+<tr><td width="100%">
+
+**🟥 Structured Ingestion Firewall** — *AI API that validates and converts support data into structured output*
+<br>`Python` `FastAPI` `Instructor` `Pydantic` `React`
+<br>🔗 [Repo](https://github.com/AmbatiNavaneeth/enterprise_structured_ingestion_firewall) · 🚀 [Live Demo](https://nexora-ai-wheat-tau.vercel.app/)
+
+</td></tr>
+<tr><td width="100%">
+
+**🟨 YouTube Lecture RAG** — *ask questions against lecture audio, with timestamp citations in English & Hinglish*
+<br>`Python` `FastAPI` `Groq` `faster-whisper` `Qdrant`
+<br>🔗 [Repo](https://github.com/AmbatiNavaneeth/YT_SCRAPPER)
+
+</td></tr>
 </table>
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=FF6B35&height=65&section=header&text=TaskFlow&fontSize=26&fontColor=ffffff&fontAlignY=65" width="100%"/>
-
-<i>Full-stack project management app for organizing projects, tasks, and team collaboration.</i>
-
-![JWT Auth](https://img.shields.io/badge/-JWT_Auth-FF6B35?style=flat-square)
-![Role-Based Access](https://img.shields.io/badge/-PBAC_Permissions-FF6B35?style=flat-square)
-![Dockerized](https://img.shields.io/badge/-Dockerized-FF6B35?style=flat-square&logo=docker&logoColor=white)
-&nbsp;|&nbsp;
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![DRF](https://img.shields.io/badge/-DRF-092E20?style=flat-square&logo=django&logoColor=white)
-![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
-[![GitHub](https://img.shields.io/badge/GitHub-View_Repo-181717?style=for-the-badge&logo=github)](https://github.com/AmbatiNavaneeth/TaskFlow)
-[![Live Demo](https://img.shields.io/badge/Live-Demo-2EA44F?style=for-the-badge&logo=vercel&logoColor=white)](https://taskflow-chi-navy.vercel.app/)
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=2EA44F&height=65&section=header&text=V9%20Home%20Furniture&fontSize=26&fontColor=ffffff&fontAlignY=65" width="100%"/>
-
-<i>Responsive business website for product browsing with direct customer contact options.</i>
-
-![Reusable Components](https://img.shields.io/badge/-Reusable_Components-2EA44F?style=flat-square)
-![WhatsApp Integration](https://img.shields.io/badge/-WhatsApp_Integration-2EA44F?style=flat-square&logo=whatsapp&logoColor=white)
-![Maps Integration](https://img.shields.io/badge/-Google_Maps-2EA44F?style=flat-square&logo=googlemaps&logoColor=white)
-&nbsp;|&nbsp;
-![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-[![GitHub](https://img.shields.io/badge/GitHub-View_Repo-181717?style=for-the-badge&logo=github)](https://github.com/AmbatiNavaneeth/v9furniture)
-[![Live Demo](https://img.shields.io/badge/Live-Demo-2EA44F?style=for-the-badge&logo=netlify&logoColor=white)](https://v9homefurniture.netlify.app/)
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=8B5CF6&height=65&section=header&text=AI%20FinOps%20%26%20Guardrail%20Proxy&fontSize=24&fontColor=ffffff&fontAlignY=65" width="100%"/>
-
-<i>OpenAI-compatible FastAPI proxy that controls LLM usage and cuts unnecessary API spend.</i>
-
-![Semantic Caching](https://img.shields.io/badge/-Semantic_Caching-8B5CF6?style=flat-square)
-![Model Routing](https://img.shields.io/badge/-Model_Routing-8B5CF6?style=flat-square)
-![Cost Tracking](https://img.shields.io/badge/-Cost_%26_Latency_Tracking-8B5CF6?style=flat-square)
-&nbsp;|&nbsp;
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Qdrant](https://img.shields.io/badge/-Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/-SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
-
-[![GitHub](https://img.shields.io/badge/GitHub-View_Repo-181717?style=for-the-badge&logo=github)](https://github.com/AmbatiNavaneeth/ai-finops-guardrail)
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=EF4444&height=65&section=header&text=Structured%20Ingestion%20Firewall&fontSize=24&fontColor=ffffff&fontAlignY=65" width="100%"/>
-
-<i>AI-powered API that validates incoming support data and converts it into structured output.</i>
-
-![LLM Integration](https://img.shields.io/badge/-LLM_Integration-EF4444?style=flat-square)
-![Structured Output](https://img.shields.io/badge/-Structured_Output-EF4444?style=flat-square)
-![Input Validation](https://img.shields.io/badge/-Input_Validation-EF4444?style=flat-square)
-&nbsp;|&nbsp;
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Pydantic](https://img.shields.io/badge/-Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
-![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-
-[![GitHub](https://img.shields.io/badge/GitHub-View_Repo-181717?style=for-the-badge&logo=github)](https://github.com/AmbatiNavaneeth/enterprise_structured_ingestion_firewall)
-[![Live Demo](https://img.shields.io/badge/Live-Demo-2EA44F?style=for-the-badge&logo=vercel&logoColor=white)](https://nexora-ai-wheat-tau.vercel.app/)
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=06B6D4&height=65&section=header&text=YouTube%20Lecture%20RAG&fontSize=26&fontColor=ffffff&fontAlignY=65" width="100%"/>
-
-<i>RAG app that lets users ask questions directly against YouTube lecture content.</i>
-
-![Audio Transcription](https://img.shields.io/badge/-Audio_Transcription-06B6D4?style=flat-square)
-![Timestamp Citations](https://img.shields.io/badge/-Timestamp_Citations-06B6D4?style=flat-square)
-![Hinglish Support](https://img.shields.io/badge/-English_%2B_Hinglish-06B6D4?style=flat-square)
-&nbsp;|&nbsp;
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Qdrant](https://img.shields.io/badge/-Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white)
-![Groq](https://img.shields.io/badge/-Groq-F55036?style=flat-square)
-
-[![GitHub](https://img.shields.io/badge/GitHub-View_Repo-181717?style=for-the-badge&logo=github)](https://github.com/AmbatiNavaneeth/YT_SCRAPPER)
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=4C8DFF&height=3&width=100" width="100%"/>
 
 ---
 
