@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=800&color=4C8DFF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Ambati+Navaneeth;Python+%2B+Full-Stack+Developer;Generative+AI+%2F+RAG+Explorer;Building+practical+AI-powered+systems" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=800&color=4C8DFF&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Ambati+Navaneeth;Python+%2B+Full-Stack+Developer;Generative+AI+%2F+RAG+Explorer;Building+practical+AI-powered+systems" alt="Typing SVG" />
 
 <p>
   <a href="https://github.com/AmbatiNavaneeth"><img src="https://img.shields.io/badge/GitHub-AmbatiNavaneeth-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
