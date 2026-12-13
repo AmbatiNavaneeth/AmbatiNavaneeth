@@ -36,7 +36,6 @@
 - 💻 Focused on **Python backend development**, **full-stack engineering**, and **AI engineering**
 - 🧠 Deep into **LLMs, RAG pipelines, semantic search, and AI agents**
 - 🛠️ I learn by **shipping real projects**, not just tutorials
-- 🌱 Currently exploring: model routing, semantic caching, and agent guardrails
 - 📫 Open to roles in **Python / Backend / Full-Stack / AI Engineering**
 
 </td>
@@ -155,10 +154,6 @@
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmbatiNavaneeth&layout=compact&hide_border=true&bg_color=0D1117&title_color=4C8DFF&text_color=FFFFFF" alt="Top languages"/>
 
 <img src="https://streak-stats.demolab.com?user=AmbatiNavaneeth&theme=dark&hide_border=true&background=0D1117&ring=4C8DFF&fire=4C8DFF&currStreakLabel=4C8DFF" alt="GitHub streak"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AmbatiNavaneeth&bg_color=0D1117&color=FFFFFF&line=4C8DFF&point=4C8DFF&area=true&hide_border=true" alt="Contribution activity graph"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=AmbatiNavaneeth&theme=darkhub&no-frame=true&row=1&column=6" alt="Trophies"/>
 
 </div>
 
