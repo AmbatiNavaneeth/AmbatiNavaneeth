@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Navaneeth 👋
+# Hi, I'm AMBATI NAVANEETH 👋
 
 ### Python Developer · Full-Stack Developer · Generative AI Explorer
 
