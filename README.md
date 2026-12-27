@@ -1,68 +1,47 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=800&color=4C8DFF&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Ambati+Navaneeth;Python+%2B+Full-Stack+Developer;AI%2FML+Engineer+%7C+RAG+Systems;Building+practical+AI-powered+systems" alt="Typing SVG" />
+<img src="assets/hero.svg" alt="Ambati Navaneeth — animated ASCII developer profile" width="100%">
 
-<p>
-  <a href="https://github.com/AmbatiNavaneeth"><img src="https://img.shields.io/badge/GitHub-AmbatiNavaneeth-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
-  <a href="https://www.linkedin.com/in/ambatinevaneeth/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"></a>
-  <a href="mailto:ambatinavaneeth9@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://leetcode.com/u/Navaneeth_Ambati/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
-</p>
-
-<img src="https://komarev.com/ghpvc/?username=AmbatiNavaneeth&style=for-the-badge&color=4C8DFF&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=AmbatiNavaneeth&style=for-the-badge&color=287cff&label=PROFILE+VIEWS" alt="Profile views">
 
 </div>
 
-<br>
+---
 
 <details open>
 <summary><b>🧭 Quick Navigation</b></summary>
-<br>
 
 | [👤 About](#-about-me) | [🛠️ Tech Stack](#️-tech-stack) | [🚀 Projects](#-featured-projects) | [📊 Analytics](#-github-analytics) | [📫 Connect](#-lets-connect) |
 |:---:|:---:|:---:|:---:|:---:|
 
 </details>
 
----
-
 ## 👤 About Me
 
-<table>
-<tr>
-<td width="70%" valign="top">
-
-- 🎓 B.Tech in Information Technology, **2026 graduate**
-- 💻 Focused on **Python backend development**, **full-stack engineering**, and **AI engineering**
-- 🧠 Deep into **LLMs, RAG pipelines, semantic search, and AI agents**
-- 🛠️ I learn by **shipping real projects**, not just tutorials
-- 📫 Open to roles in **Python / Backend / Full-Stack / AI Engineering**
-
-</td>
-<td width="30%" align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=AmbatiNavaneeth&show_icons=true&hide_border=true&bg_color=00000000&title_color=4C8DFF&icon_color=4C8DFF&text_color=FFFFFF&rank_icon=github&hide_rank=false" alt="quick stats" width="100%"/>
-
-</td>
-</tr>
-</table>
+- 🎓 B.Tech in Information Technology — 2026 graduate.
+- 💻 Focused on **Python backend development**, **full-stack engineering**, and **AI engineering**.
+- 🧠 Working with **LLM integrations, RAG pipelines, semantic search, embeddings, and AI agents**.
+- 🛠️ I learn by building practical projects and documenting what I build.
+- 🎯 Interested in **Python, Backend, Full-Stack, and AI Engineering** opportunities.
 
 ---
 
 ## 🛠️ Tech Stack
 
-<details open>
-<summary><b>Click to expand full stack</b></summary>
-<br>
+The technologies below are from my stated profile stack and the technology sections of my project documentation.
 
-**Backend**
+<details open>
+<summary><b>Backend</b></summary>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![DRF](https://img.shields.io/badge/Django_REST-ff1709?style=for-the-badge&logo=django&logoColor=white)
+![Django REST Framework](https://img.shields.io/badge/Django_REST_Framework-ff1709?style=for-the-badge&logo=django&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
-**Frontend**
+</details>
+
+<details>
+<summary><b>Frontend</b></summary>
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -72,7 +51,10 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 
-**Databases & Vector Stores**
+</details>
+
+<details>
+<summary><b>Databases & Vector Stores</b></summary>
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
@@ -80,14 +62,24 @@
 ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-3C3C3C?style=for-the-badge)
 
-**AI / GenAI**
+</details>
 
-![LLM](https://img.shields.io/badge/LLM_Integration-412991?style=for-the-badge&logo=openai&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG_Pipelines-FF6F00?style=for-the-badge)
+<details>
+<summary><b>AI / GenAI</b></summary>
+
+![LLM Integration](https://img.shields.io/badge/LLM_Integration-412991?style=for-the-badge&logo=openai&logoColor=white)
+![RAG Pipelines](https://img.shields.io/badge/RAG_Pipelines-FF6F00?style=for-the-badge)
 ![Embeddings](https://img.shields.io/badge/Embeddings-00A3E0?style=for-the-badge)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-4C8DFF?style=for-the-badge)
+![Groq](https://img.shields.io/badge/Groq-000000?style=for-the-badge)
+![Faster Whisper](https://img.shields.io/badge/Faster--Whisper-5B4BCE?style=for-the-badge)
+![Instructor](https://img.shields.io/badge/Instructor-243B53?style=for-the-badge)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge)
 
-**Tools & DevOps**
+</details>
+
+<details>
+<summary><b>Tools & DevOps</b></summary>
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -101,49 +93,79 @@
 
 ## 🚀 Featured Projects
 
-<table width="100%">
-<tr><td width="100%">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**🟦 Service Hub** — *service-booking platform with full browse-and-book workflow*
-<br>`Python` `Django` `MySQL` `JavaScript`
-<br>🔗 [Repo](https://github.com/AmbatiNavaneeth/servicehub) · 🚀 [Live Demo](https://servicehub-xi-two.vercel.app/)
+### 🟦 [Service Hub](https://github.com/AmbatiNavaneeth/servicehub)
 
-</td></tr>
-<tr><td width="100%">
+A home-services marketplace for Hyderabad residents to discover providers, compare services, read reviews, and book services.
 
-**🟧 TaskFlow** — *full-stack project management with JWT auth & role-based (PBAC) permissions*
-<br>`Python` `Django REST` `React` `MySQL` `Docker`
-<br>🔗 [Repo](https://github.com/AmbatiNavaneeth/TaskFlow) · 🚀 [Live Demo](https://taskflow-chi-navy.vercel.app/)
+`Python` `Django` `MySQL` `JavaScript`
 
-</td></tr>
-<tr><td width="100%">
+[Repository](https://github.com/AmbatiNavaneeth/servicehub) · [Live Demo](https://servicehub-xi-two.vercel.app/)
 
-**🟩 V9 Home Furniture** — *responsive business site with WhatsApp & Maps integration*
-<br>`React` `JavaScript` `CSS3`
-<br>🔗 [Repo](https://github.com/AmbatiNavaneeth/v9furniture) · 🚀 [Live Demo](https://v9homefurniture.netlify.app/)
+</td>
+<td width="50%" valign="top">
 
-</td></tr>
-<tr><td width="100%">
+### 🟧 [TaskFlow](https://github.com/AmbatiNavaneeth/TaskFlow)
 
-**🟪 AI FinOps & Guardrail Proxy** — *OpenAI-compatible proxy with semantic caching & model routing to cut LLM spend*
-<br>`Python` `FastAPI` `Groq API` `Qdrant` `SQLAlchemy`
-<br>🔗 [Repo](https://github.com/AmbatiNavaneeth/ai-finops-guardrail)
+A project-management platform with JWT authentication, project and task workflows, and centralized Policy-Based Access Control (PBAC).
 
-</td></tr>
-<tr><td width="100%">
+`Django REST Framework` `React` `MySQL` `Docker`
 
-**🟥 Structured Ingestion Firewall** — *AI API that validates and converts support data into structured output*
-<br>`Python` `FastAPI` `Instructor` `Pydantic` `React`
-<br>🔗 [Repo](https://github.com/AmbatiNavaneeth/enterprise_structured_ingestion_firewall) · 🚀 [Live Demo](https://nexora-ai-wheat-tau.vercel.app/)
+[Repository](https://github.com/AmbatiNavaneeth/TaskFlow) · [Live Demo](https://taskflow-chi-navy.vercel.app/)
 
-</td></tr>
-<tr><td width="100%">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**🟨 YouTube Lecture RAG** — *ask questions against lecture audio, with timestamp citations in English & Hinglish*
-<br>`Python` `FastAPI` `Groq` `faster-whisper` `Qdrant`
-<br>🔗 [Repo](https://github.com/AmbatiNavaneeth/YT_SCRAPPER)
+### 🟪 [AI FinOps & Agent Guardrail Proxy](https://github.com/AmbatiNavaneeth/ai-finops-guardrail)
 
-</td></tr>
+An OpenAI-compatible middleware gateway with semantic caching, model routing, session guardrails, token budgets, request metrics, and a React dashboard.
+
+`Python` `FastAPI` `Groq` `Qdrant` `FastEmbed` `SQLite`
+
+[Repository](https://github.com/AmbatiNavaneeth/ai-finops-guardrail)
+
+</td>
+<td width="50%" valign="top">
+
+### 🟥 [Enterprise Structured Ingestion Firewall](https://github.com/AmbatiNavaneeth/enterprise_structured_ingestion_firewall)
+
+An AI customer-support workflow that validates incoming messages, classifies intent, extracts structured data, and maintains conversation memory.
+
+`FastAPI` `Groq` `Instructor` `Pydantic` `Supabase` `React`
+
+[Repository](https://github.com/AmbatiNavaneeth/enterprise_structured_ingestion_firewall) · [Live Demo](https://nexora-ai-wheat-tau.vercel.app/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🟨 [YouTube Lecture RAG](https://github.com/AmbatiNavaneeth/YT_SCRAPPER)
+
+A RAG application for DSA lecture playlists: transcribes videos, retrieves relevant lecture segments, and answers questions with timestamp citations in English and Hinglish.
+
+`Python` `FastAPI` `Faster-Whisper` `BGE-M3` `Qdrant` `Groq`
+
+[Repository](https://github.com/AmbatiNavaneeth/YT_SCRAPPER)
+
+</td>
+<td width="50%" valign="top">
+
+### 🟩 [V9 Home Furniture](https://github.com/AmbatiNavaneeth/v9furniture)
+
+A responsive business website for V9 Home Furniture.
+
+`React` `JavaScript` `CSS3`
+
+[Repository](https://github.com/AmbatiNavaneeth/v9furniture) · [Live Demo](https://v9homefurniture.netlify.app/)
+
+</td>
+</tr>
 </table>
 
 ---
@@ -152,10 +174,10 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=AmbatiNavaneeth&show_icons=true&hide_border=true&bg_color=0D1117&title_color=4C8DFF&icon_color=4C8DFF&text_color=FFFFFF&rank_icon=github" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmbatiNavaneeth&layout=compact&hide_border=true&bg_color=0D1117&title_color=4C8DFF&text_color=FFFFFF" alt="Top languages"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=AmbatiNavaneeth&show_icons=true&hide_border=true&bg_color=0D1117&title_color=4C8DFF&icon_color=4C8DFF&text_color=FFFFFF&rank_icon=github" alt="GitHub statistics">
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmbatiNavaneeth&layout=compact&hide_border=true&bg_color=0D1117&title_color=4C8DFF&text_color=FFFFFF" alt="Top languages">
 
-<img src="https://streak-stats.demolab.com?user=AmbatiNavaneeth&theme=dark&hide_border=true&background=0D1117&ring=4C8DFF&fire=4C8DFF&currStreakLabel=4C8DFF" alt="GitHub streak"/>
+<img src="https://streak-stats.demolab.com?user=AmbatiNavaneeth&theme=dark&hide_border=true&background=0D1117&ring=4C8DFF&fire=4C8DFF&currStreakLabel=4C8DFF" alt="GitHub contribution streak">
 
 </div>
 
@@ -165,15 +187,13 @@
 
 <div align="center">
 
-I'm interested in opportunities in **Python development, backend engineering, full-stack development, and AI engineering.**
+Interested in **Python development, backend engineering, full-stack development, and AI engineering** opportunities.
 
-<p>
-  <a href="https://www.linkedin.com/in/ambatinevaneeth/"><img src="https://img.shields.io/badge/LinkedIn-ambatinevaneeth-0A66C2?style=for-the-badge&logo=linkedin" /></a>
-  <a href="https://leetcode.com/u/Navaneeth_Ambati/"><img src="https://img.shields.io/badge/LeetCode-Navaneeth__Ambati-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
-  <a href="mailto:ambatinavaneeth9@gmail.com"><img src="https://img.shields.io/badge/Email-ambatinavaneeth9%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/AmbatiNavaneeth"><img src="https://img.shields.io/badge/GitHub-AmbatiNavaneeth-181717?style=for-the-badge&logo=github" /></a>
-</p>
+[![GitHub](https://img.shields.io/badge/GitHub-AmbatiNavaneeth-181717?style=for-the-badge&logo=github)](https://github.com/AmbatiNavaneeth)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ambatinevaneeth/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Navaneeth__Ambati-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Navaneeth_Ambati/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ambatinavaneeth9@gmail.com)
 
-<i>Building, learning, and improving — one project at a time.</i>
+*Building, learning, and improving — one project at a time.*
 
 </div>
